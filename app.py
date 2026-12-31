@@ -24,8 +24,8 @@ with st.sidebar:
     st.caption("대학생")
 
 # 기존 디지털 명함 본문
-st.title("반가워! 나는 솔이야 👋")
-st.write("제 디지털 명함에 오신 것을 환영합니다!")
+st.title("안녕하세요 솔입니 👋")
+st.write("디지털 명함에 오신 것을 환영합니다.")
 st.divider()
 
 left, right = st.columns([2, 1])
@@ -33,7 +33,7 @@ left, right = st.columns([2, 1])
 with left:
     st.subheader("자기소개")
     st.write(
-        "안녕하세요. 솔입니다. 잘 부탁드립니다. "
+        "안녕하세요솔입니다잘부탁드립니다. "
         "취미로 게임하기를 좋아하는 대학생입니다."
     )
 
