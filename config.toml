@@ -1,0 +1,8 @@
+
+[theme]
+base = "light"                       # 밝은 테마 적용
+primaryColor = "#7295A6"             # 더스티 블루 강조색
+backgroundColor = "#F1F5F7"          # 밝은 미스트 화이트 배경
+secondaryBackgroundColor = "#DCE7EC" # 실버 블루 사이드바
+textColor = "#344955"                # 가독성을 위한 진한 글자색
+font = "sans serif"                  # 기존 글꼴 유지
