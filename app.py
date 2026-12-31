@@ -6,7 +6,7 @@ from pathlib import Path
 BASE_DIR = Path(__file__).parent.resolve()
 
 st.set_page_config(
-    page_title="반가워! 나는 솔이야",
+    page_title="안녕하세요 솔입니다.",
     page_icon="👋",
     layout="wide",
 )
@@ -24,7 +24,7 @@ with st.sidebar:
     st.caption("대학생")
 
 # 기존 디지털 명함 본문
-st.title("안녕하세요 솔입니 👋")
+st.title("안녕하세요 솔입니다.👋")
 st.write("디지털 명함에 오신 것을 환영합니다.")
 st.divider()
 
